@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Handicap differential",
+  "unit": "index",
+  "fields": [
+   {
+    "label": "Score",
+    "default": 88.0
+   },
+   {
+    "label": "Course rating",
+    "default": 71.5
+   },
+   {
+    "label": "Slope",
+    "default": 128.0
+   }
+  ],
+  "expr": "(a-b)*113/c"
+ },
+ {
+  "name": "Putts per hole",
+  "unit": "putts",
+  "fields": [
+   {
+    "label": "Total putts",
+    "default": 32.0
+   },
+   {
+    "label": "Holes",
+    "default": 18.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Fairways hit",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Fairways hit",
+    "default": 8.0
+   },
+   {
+    "label": "Fairways possible",
+    "default": 14.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Greens in regulation",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Greens hit",
+    "default": 7.0
+   },
+   {
+    "label": "Holes",
+    "default": 18.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Driving distance gain",
+  "unit": "m",
+  "fields": [
+   {
+    "label": "New drive (m)",
+    "default": 232.0
+   },
+   {
+    "label": "Old drive (m)",
+    "default": 218.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Club gap",
+  "unit": "m",
+  "fields": [
+   {
+    "label": "Longer club (m)",
+    "default": 165.0
+   },
+   {
+    "label": "Shorter club (m)",
+    "default": 152.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Green fee per hole",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Green fee (\u20ac)",
+    "default": 45.0
+   },
+   {
+    "label": "Holes",
+    "default": 18.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Balls lost per round",
+  "unit": "balls",
+  "fields": [
+   {
+    "label": "Balls lost",
+    "default": 9.0
+   },
+   {
+    "label": "Rounds",
+    "default": 4.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Round walking distance",
+  "unit": "km",
+  "fields": [
+   {
+    "label": "Course length (km)",
+    "default": 6.1
+   },
+   {
+    "label": "Extra share (%)",
+    "default": 18.0
+   }
+  ],
+  "expr": "a*(1+b/100)"
+ },
+ {
+  "name": "Practice balls weekly",
+  "unit": "balls",
+  "fields": [
+   {
+    "label": "Sessions",
+    "default": 3.0
+   },
+   {
+    "label": "Balls per session",
+    "default": 60.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Score vs par",
+  "unit": "strokes",
+  "fields": [
+   {
+    "label": "Score",
+    "default": 88.0
+   },
+   {
+    "label": "Par",
+    "default": 72.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Membership value",
+  "unit": "\u20ac/round",
+  "fields": [
+   {
+    "label": "Annual fee (\u20ac)",
+    "default": 900.0
+   },
+   {
+    "label": "Rounds per year",
+    "default": 40.0
+   }
+  ],
+  "expr": "a/b"
+ }
+]
